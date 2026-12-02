@@ -317,7 +317,7 @@
                 "id": 843133707,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T17:28:36Z",
+                "last_commit": "2026-12-01T23:26:56Z",
                 "open_issues": 42,
                 "owner": "OpenMined",
                 "repo": "syft",
@@ -720,11 +720,11 @@
                 "id": 45717250,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T09:35:33Z",
-                "open_issues": 3451,
+                "last_commit": "2026-12-02T16:13:31Z",
+                "open_issues": 3455,
                 "owner": "tensorflow",
                 "repo": "tensorflow",
-                "stars": 201900,
+                "stars": 201975,
                 "topics": [
                   "deep-learning",
                   "deep-neural-networks",
@@ -1115,7 +1115,7 @@
                 "open_issues": 15,
                 "owner": "SaschaWillems",
                 "repo": "Vulkan",
-                "stars": 12232,
+                "stars": 12233,
                 "topics": [
                   "glsl",
                   "hlsl",
@@ -1188,10 +1188,10 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-26T15:11:17Z",
-                "open_issues": 1335,
+                "open_issues": 1337,
                 "owner": "Tencent",
                 "repo": "ncnn",
-                "stars": 24128,
+                "stars": 24145,
                 "topics": [
                   "android",
                   "arm-neon",
@@ -1233,7 +1233,7 @@
                 "open_issues": 2006,
                 "owner": "apache",
                 "repo": "mxnet",
-                "stars": 20786,
+                "stars": 20787,
                 "topics": [
                   "mxnet"
                 ]
@@ -1256,7 +1256,7 @@
                 "open_issues": 10,
                 "owner": "ARM-software",
                 "repo": "ComputeLibrary",
-                "stars": 3213,
+                "stars": 3214,
                 "topics": [
                   "aarch64",
                   "android",
@@ -1613,7 +1613,7 @@
                 "open_issues": 449,
                 "owner": "MTG",
                 "repo": "essentia",
-                "stars": 3826,
+                "stars": 3827,
                 "topics": [
                   "audio",
                   "audio-analysis",
@@ -1896,7 +1896,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:36:19.072Z",
+    "last_updated": "2026-12-02T16:26:39.188Z",
     "original_repository_info": {
       "archived": false,
       "description": "Weekly report and awesome list of embedded-ai.",
